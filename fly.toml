@@ -4,7 +4,10 @@ app = 'sheets-mcp'
 primary_region = 'syd'
 
 [build]
-ignorefile = ".gitignore"
+
+[env]
+NODE_ENV = 'production'
+SHEET_ID = '1IIp3t0sR_BN1SA3ph9xZ79xGu7JaGsKeO2a91nAq7P0'
 
 [http_service]
 internal_port = 3000
@@ -18,7 +21,3 @@ processes = ['app']
 memory = '1gb'
 cpu_kind = 'shared'
 cpus = 1
-
-[env]
-NODE_ENV = "production"
-SHEET_ID = "1IIp3t0sR_BN1SA3ph9xZ79xGu7JaGsKeO2a91nAq7P0"
