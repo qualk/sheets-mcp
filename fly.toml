@@ -1,0 +1,24 @@
+# See https://fly.io/docs/reference/configuration/ for information about how to use this file.
+
+app = 'sheets-mcp'
+primary_region = 'syd'
+
+[build]
+ignorefile = ".gitignore"
+
+[http_service]
+internal_port = 3000
+force_https = true
+auto_stop_machines = 'stop'
+auto_start_machines = true
+min_machines_running = 0
+processes = ['app']
+
+[[vm]]
+memory = '1gb'
+cpu_kind = 'shared'
+cpus = 1
+
+[env]
+NODE_ENV = "production"
+SHEET_ID = "1IIp3t0sR_BN1SA3ph9xZ79xGu7JaGsKeO2a91nAq7P0"
